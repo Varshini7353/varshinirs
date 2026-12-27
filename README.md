@@ -17,18 +17,21 @@
 
 ### 🧰 Tech Stack & Tools
 
-**Languages & Backend**  
+**Languages & Backend**
+
 ![Java](https://shields.io)
 ![Python](https://shields.io)
 ![Servlets](https://shields.io)
 ![JDBC](https://shields.io)
 
-**Frontend & Database**  
+**Frontend & Database**
+
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![MySQL](https://shields.io)
 
-**Tools & IDEs**  
+**Tools & IDEs**
+
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
 ![Maven](https://shields.io)
@@ -41,8 +44,8 @@
 ### 📊 GitHub Activity & Language Breakdown
 
 <p align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165em" src="https://vercel.app" alt="Most Used Languages" />
 </p>
 
 <p align="center">
