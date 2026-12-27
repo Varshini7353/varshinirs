@@ -2,7 +2,7 @@
 <h3 align="center">Java Full-Stack Developer | Backend & Web Enthusiast</h3>
 
 <p align="center">
-  <img src="https://komarev.com" alt="Varshini7353" />
+  <img src="https://komarev.com" alt="Profile Views" />
 </p>
 
 ---
@@ -17,18 +17,18 @@
 
 ### 🧰 Tech Stack & Tools
 
-**Languages & Backend**
+**Languages & Backend**  
 ![Java](https://shields.io)
 ![Python](https://shields.io)
 ![Servlets](https://shields.io)
 ![JDBC](https://shields.io)
 
-**Frontend & Database**
+**Frontend & Database**  
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 ![MySQL](https://shields.io)
 
-**Tools & IDEs**
+**Tools & IDEs**  
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
 ![Maven](https://shields.io)
@@ -53,6 +53,6 @@
 
 ### 📫 Connect With Me
 <p align="left">
-  <a href="https://linkedin.com" target="blank"><img align="center" src="https://shields.io" alt="LinkedIn" /></a>
-  <a href="mailto:varshavarsha66637@gmail.com"><img align="center" src="https://shields.io" alt="Email" /></a>
+  <a href="https://linkedin.com" target="_blank"><img src="https://shields.io" alt="LinkedIn" /></a>
+  <a href="mailto:varshavarsha66637@gmail.com"><img src="https://shields.io" alt="Email" /></a>
 </p>
